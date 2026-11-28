@@ -1,0 +1,12 @@
+
+Complaint_ID,Date,Product,Department,Complaint,Severity,Status
+C001,2026-01-05,Infusion Pump,Production,Device stopped during operation,High,Open
+C002,2026-01-07,Syringe Pump,Quality,Display screen not working,Medium,Open
+C003,2026-01-09,Infusion Pump,Production,Flow rate inconsistent,High,Investigating
+C004,2026-01-12,Patient Monitor,Service,Device overheating,High,Open
+C005,2026-01-15,Syringe Pump,Production,Display screen flickering,Medium,Closed
+C006,2026-01-18,Infusion Pump,Quality,Device stopped unexpectedly,High,Investigating
+C007,2026-01-20,Patient Monitor,Service,Alarm not functioning,High,Open
+C008,2026-01-23,Syringe Pump,Production,Display issue repeated,Low,Closed
+C009,2026-01-25,Infusion Pump,Quality,Flow rate issue reported,High,Open
+C010,2026-01-27,Patient Monitor,Production,Battery drains quickly,Medium,Open
